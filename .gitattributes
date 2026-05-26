@@ -1,0 +1,13 @@
+# Normalizovat line endings na LF pro všechny textové soubory
+* text=auto eol=lf
+
+# Binární soubory
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary

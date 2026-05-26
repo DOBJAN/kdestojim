@@ -1,0 +1,25 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Dart/Flutter best practices
+    - always_use_package_imports
+    - avoid_dynamic_calls
+    - avoid_print
+    - cancel_subscriptions
+    - close_sinks
+    - directives_ordering
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_fields
+    - prefer_final_locals
+    - sized_box_for_whitespace
+    - use_colored_box
+    - use_decorated_box
+
+analyzer:
+  errors:
+    invalid_annotation_target: ignore  # pro freezed
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
