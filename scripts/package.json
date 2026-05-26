@@ -1,0 +1,16 @@
+{
+  "name": "kdestojim-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "import": "tsx inspire-import.ts",
+    "import:katastr": "tsx inspire-import.ts --katastr"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

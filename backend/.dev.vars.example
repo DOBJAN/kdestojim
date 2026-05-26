@@ -1,0 +1,6 @@
+# Zkopírujte tento soubor jako .dev.vars (NIKDY necommitovat .dev.vars!)
+# Lokální PostgreSQL (Docker Compose):
+DATABASE_URL=postgresql://kdestojim:kdestojim_dev@localhost:5432/kdestojim
+
+# Pro produkci (Neon.tech) – nastavit přes: wrangler secret put DATABASE_URL
+# DATABASE_URL=postgresql://user:pass@ep-xxx.eu-central-1.aws.neon.tech/kdestojim?sslmode=require

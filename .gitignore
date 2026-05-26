@@ -1,0 +1,63 @@
+# ===========================
+# Flutter / Dart
+# ===========================
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.pub-cache/
+app/.pub/
+app/build/
+app/*.iml
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+app/android/app/google-services.json
+app/ios/.symlinks/
+app/ios/Flutter/.last_build_id
+app/ios/Pods/
+app/ios/Podfile.lock
+app/**/*.g.dart
+app/**/*.freezed.dart
+
+# ===========================
+# Node.js / Backend
+# ===========================
+backend/node_modules/
+backend/dist/
+backend/.wrangler/
+backend/.dev.vars
+scripts/node_modules/
+scripts/dist/
+
+# ===========================
+# Env soubory – NIKDY necommitovat klíče!
+# ===========================
+.env
+.env.local
+.env.*.local
+*.env
+.dev.vars
+
+# ===========================
+# IDE
+# ===========================
+.idea/
+.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Logy
+# ===========================
+*.log
+npm-debug.log*

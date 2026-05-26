@@ -1,0 +1,53 @@
+name: kdestojim
+description: Mobilní aplikace pro zobrazení parcel z katastru nemovitostí ČR.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Mapa
+  maplibre_gl: ^0.21.0
+
+  # GPS / poloha
+  geolocator: ^13.0.0
+  permission_handler: ^11.3.0
+
+  # State management
+  flutter_riverpod: ^2.5.0
+  riverpod_annotation: ^2.3.0
+
+  # Navigace
+  go_router: ^14.3.0
+
+  # HTTP klient
+  dio: ^5.7.0
+
+  # Modely (JSON serialization)
+  freezed_annotation: ^2.4.0
+  json_annotation: ^4.9.0
+
+  # UI helpers
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.0
+  freezed: ^2.5.0
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.4.0
+  custom_lint: ^0.6.0
+  riverpod_lint: ^2.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/

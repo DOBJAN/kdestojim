@@ -1,0 +1,19 @@
+name = "kdestojim-backend"
+main = "src/index.ts"
+compatibility_date = "2024-10-22"
+compatibility_flags = ["nodejs_compat"]
+
+# Lokální vývojový server
+[dev]
+port = 8787
+
+# Environment variables (produkce – přes `wrangler secret put DATABASE_URL`)
+# POZOR: .dev.vars soubor pro lokální vývoj – NENÍ commitován do gitu!
+# Viz .dev.vars.example
+
+[vars]
+ENVIRONMENT = "development"
+
+# Produkční prostředí
+[env.production]
+vars = { ENVIRONMENT = "production" }
